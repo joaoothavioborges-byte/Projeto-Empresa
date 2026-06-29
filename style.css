@@ -1,0 +1,90 @@
+*{
+    box-sizing:border-box;
+}
+
+body{
+    margin:0;
+    font-family:Arial;
+    background:#f5f7fb;
+}
+
+.sidebar{
+    position:fixed;
+    width:220px;
+    top:0;
+    left:0;
+    bottom:0;
+    background:#0b2a55;
+    padding:20px;
+}
+
+.sidebar a{
+    display:block;
+    color:white;
+    text-decoration:none;
+    padding:10px;
+    margin-bottom:10px;
+}
+
+.ativo{
+    background:#0b63ce;
+    border-radius:10px;
+}
+
+.topbar{
+    margin-left:220px;
+    height:70px;
+    background:white;
+    padding:20px;
+    border-bottom:1px solid #ddd;
+}
+
+.container{
+    margin-left:220px;
+    padding:30px;
+}
+
+.cards-resumo{
+    display:grid;
+    grid-template-columns:repeat(5,1fr);
+    gap:15px;
+}
+
+.card-resumo,
+.card-produto,
+.detalhe-produto{
+    background:white;
+    padding:20px;
+    border-radius:15px;
+}
+
+.grid-produtos{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+}
+
+.botao{
+    background:#0b63ce;
+    color:white;
+    padding:10px 15px;
+    text-decoration:none;
+    border-radius:8px;
+}
+
+.tabela-dados{
+    width:100%;
+    background:white;
+    border-collapse:collapse;
+}
+
+.tabela-dados th,
+.tabela-dados td{
+    border:1px solid #ddd;
+    padding:10px;
+}
+
+.rodape{
+    margin-left:220px;
+    padding:20px;
+}
